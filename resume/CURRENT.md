@@ -281,6 +281,7 @@ These are personal projects developed after November 2026 to explore personal in
 
 - Monitors power consumption, electrical parameters, and device operating status through a CozyLife Wi-Fi Smart Plug.
 - Monitors system availability, detects unexpected shutdowns and restarts, and sends notifications via Discord.
+- Automatically calculates electricity costs and generates scheduled reports on a weekly, monthly, and yearly basis, delivered via Discord.
 - **Code:** [https://github.com/nguyenhung1903/cozylife-monitor](https://github.com/nguyenhung1903/cozylife-monitor)
 
 ## Skills
