@@ -50,6 +50,7 @@ I have authored and co-authored 10+ research papers and received several academi
 **AI Software Engineer** — Aug 2025 - Sept 2026
 
 - Developed and deployed automation systems for low-code AI model training and data management as part of the [**Dubai-Premiere: TrAInity – AI-Empowerment**](https://lnkd.in/p/gYsuJ6rw) project.
+- Provided technical training to team members on AI projects, system architectures, and end-to-end workflows.
 - Built an end-to-end automated pipeline for image classification and object detection, covering dataset analysis (EDA), preprocessing, model training, and evaluation. Simplified the workflow so users only need to provide datasets and select the number of GPUs, with automated training reports generated upon completion.
 
 ### SLA Software Logistik Artland GmbH
