@@ -129,7 +129,7 @@ Submitted to Signal, Image and Video Processing (Journal Q2) — 2025
 
 - Status: Under review
 - An Hung Nguyen, Minh Tuan Pham
-- [dx.doi.org/10.21203/rs.3.rs-7260641/v1](https://dx.doi.org/10.21203/rs.3.rs-7260641/v1)
+- DOI: [10.21203/rs.3.rs-7260641/v1](https://dx.doi.org/10.21203/rs.3.rs-7260641/v1)
 - This work is part of my undergraduate research project and capstone thesis.
 
 ### Optimizing Retrieval in Vietnamese Literary QA Using Named-Entity Relationship Graphs
@@ -148,53 +148,52 @@ Manuscript under review — 2025
 
 ### Adaptive Hybrid Transformer Network with Frequency Attention for All-in-One Image Restoration
 
-PSBB25 — Moscow, RUSSIA — June 09 - 11, 2025
+International Workshop “Photogrammetric techniques for environmental and infraStructure monitoring, Biometrics and Biomedicine” – PSBB25 — Moscow, RUSSIA — June 09 - 11, 2025
 
 - Cong Thang Pham, An Hung Nguyen, Quoc Cuong Nguyen, Minh Nhat Phan, Thanh Than Nguyen
-- 10.5194/isprs-archives-XLVIII-2-W9-2025-213-2025
+- DOI: [10.5194/isprs-archives-XLVIII-2-W9-2025-213-2025](https://doi.org/10.5194/isprs-archives-XLVIII-2-W9-2025-213-2025)
 
 ### DehazeCLNet: A Contrastive Learning Framework with Advanced Feature Extraction for Image Dehazing
 
 SOICT 2024 (Springer CCIS) — Danang, Vietnam — December 13-15, 2024
 
 - Cong Thang Pham, An Hung Nguyen, Quoc Cuong Nguyen, Minh Nhat Phan
-- 10.1007/978-981-96-4282-3_23
+- DOI: [10.1007/978-981-96-4282-3_23](https://doi.org/10.1007/978-981-96-4282-3_23)
 
 ### Enhancing Image Classification Capabilities In The Vision Transformer Network Model With Quaternion Algebra
 
 CITA 2024 — Danang, Vietnam — July, 2024
 
 - Minh Tuan Pham, An Hung Nguyen
-- [https://elib.vku.udn.vn/handle/123456789/4031](https://elib.vku.udn.vn/handle/123456789/4031)
-- [https://nguyenhung.me/paper/QViT.pdf](https://nguyenhung.me/paper/QViT.pdf)
+- [https://elib.vku.udn.vn/handle/123456789/4031](https://elib.vku.udn.vn/handle/123456789/4031) | [PDF](https://nguyenhung.me/paper/QViT.pdf)
 
 ### Enhancing Convolutional Neural Network Architectures with Long Short-Term Memory for Improved Image Classification
 
-IEEE: Institute of Electrical and Electronics Engineers — Danang, Vietnam — November 10-11, 2023
+ATiGB 2023, International Scientific Conference on Applying New Technology in Green Buildings (IEEE) — Danang, Vietnam — November 10-11, 2023
 
 - An Hung Nguyen, Minh Tuan Pham
-- 10.1109/ATiGB59969.2023.10364368
+- DOI: [10.1109/ATiGB59969.2023.10364368](https://doi.org/10.1109/ATiGB59969.2023.10364368)
 
 ### Quaternion Convolutional Neural Networks for Depth Estimation
 
-IEEE: Institute of Electrical and Electronics Engineers — Mie, Japan — January 4, 2023
+SCIS&ISIS 2022, IEEE Joint International Conference on Soft Computing and Intelligent Systems — Mie, Japan — January 4, 2023
 
 - An Hung Nguyen, Cao Duy Hoang, Dang Hoang Phu Phan, Minh Tuan Pham
-- [https://doi.org/10.1109/SCISISIS55246.2022.10002074](https://doi.org/10.1109/SCISISIS55246.2022.10002074)
+- DOI: [10.1109/SCISISIS55246.2022.10002074](https://doi.org/10.1109/SCISISIS55246.2022.10002074)
 
 ### Weight Initialization for Complex Number Convolutional Neural Networks Using Genetic Algorithms
 
 Journal on Information Technologies and Communications — Vietnam — June 30, 2022
 
 - Minh Tuan Pham, An Hung Nguyen
-- [https://doi.org/10.32913/mic-ict-research-vn.v2022.n1.1054](https://doi.org/10.32913/mic-ict-research-vn.v2022.n1.1054)
+- DOI: [10.32913/mic-ict-research-vn.v2022.n1.1054](https://doi.org/10.32913/mic-ict-research-vn.v2022.n1.1054) | [PDF](https://vjol.info.vn/mic/en/article/view/184811/160592/)
 
 ### Efficient Complex Valued Neural Network with Fourier Transform on Image Denoising
 
-ACM: Association for Computing Machinery — Dubai, UAE — December 16, 2021
+ICFNDS 2021, ACM International Conference on Future Networks and Distributed System — Dubai, UAE — December 16, 2021
 
 - Minh Tuan Pham, Van Quang Nguyen, Cao Duy Hoang, An Hung Nguyen
-- [https://doi.org/10.1145/3508072.3508081](https://doi.org/10.1145/3508072.3508081)
+- DOI: [10.1145/3508072.3508081](https://doi.org/10.1145/3508072.3508081)
 
 ## Top honors and awards
 
