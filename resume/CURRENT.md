@@ -284,6 +284,14 @@ These are personal projects developed after November 2026 to explore personal in
 - Automatically calculates electricity costs and generates scheduled reports on a weekly, monthly, and yearly basis, delivered via Discord.
 - **Code:** [https://github.com/nguyenhung1903/cozylife-monitor](https://github.com/nguyenhung1903/cozylife-monitor)
 
+### Computer Management: A Hardware-Software Integrated LAN Monitoring and Remote Control System
+
+- Integrates software-based workstation monitoring with ESP32-based hardware controllers for centralized LAN computer management and remote power control.
+- Collects real-time CPU, RAM, and network statistics through a C++ Linux client, communicating with the server via TCP sockets, while ESP32 relay controllers handle physical PC power and cooling fan control.
+- Provides a centralized web dashboard for real-time monitoring, remote device control, and system management using FastAPI, SQLite, and Docker.
+- **Code:** [https://github.com/nguyenhung1903/computer-management](https://github.com/nguyenhung1903/computer-management)
+- **Firmware:** [https://github.com/nguyenhung1903/ESP32C3-PC-Controller](https://github.com/nguyenhung1903/ESP32C3-PC-Controller)
+
 ## Skills
 
 - **Programming:** C/C++, Python (Pandas, PyTorch, NumPy, Scikit-learn. etc), Java, dot NET, React Native, SQL.
