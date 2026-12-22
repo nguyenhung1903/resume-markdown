@@ -25,7 +25,7 @@ I have authored and co-authored 10+ research papers and received several academi
 ### University of Science and Technology - The University of Danang
 *Danang, VN*
 
-**B.S., Information Technology** — 2021 - 2025
+**B.S., Information Technology (21T_DT)** — 2021 - 2025
 
 - Grade: 3.65/4.0
 - Excellent Bachelor's Degree
