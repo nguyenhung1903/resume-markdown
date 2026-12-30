@@ -289,8 +289,7 @@ These are personal projects developed after November 2026 to explore personal in
 - Integrates software-based workstation monitoring with ESP32-based hardware controllers for centralized LAN computer management and remote power control.
 - Collects real-time CPU, RAM, and network statistics through a C++ Linux client, communicating with the server via TCP sockets, while ESP32 relay controllers handle physical PC power and cooling fan control.
 - Provides a centralized web dashboard for real-time monitoring, remote device control, and system management using FastAPI, SQLite, and Docker.
-- **Code:** [https://github.com/nguyenhung1903/computer-management](https://github.com/nguyenhung1903/computer-management)
-- **Firmware:** [https://github.com/nguyenhung1903/ESP32C3-PC-Controller](https://github.com/nguyenhung1903/ESP32C3-PC-Controller)
+- [STORY](https://blog.nguyenhung.me/20260809-ki-su-build-he-thong-bat-tat-voi-esp32-copy/) | [CODE](https://github.com/nguyenhung1903/computer-management) | [FIRMWARE](https://github.com/nguyenhung1903/ESP32C3-PC-Controller)
 
 ## Skills
 
@@ -299,5 +298,5 @@ These are personal projects developed after November 2026 to explore personal in
 - **Soft Skills:** Time Management, Teamwork, Leadership, Problem-solving, Documentation, Engaging Presentation.
 
 ## Languages
-- English: Minimum Professional Proficiency (IELTS 5.5)
+- English: Minimum Professional Proficiency (IELTS 5.5 | {L 6.0, R 5.5, W 5.0, S 5.0})
 - Vietnamese: Native proficiency
